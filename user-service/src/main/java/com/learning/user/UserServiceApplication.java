@@ -1,13 +1,13 @@
-package com.learning.showverse;
+package com.learning.user;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ShowverseApplication {
+public class UserServiceApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ShowverseApplication.class, args);
+		SpringApplication.run(UserServiceApplication.class, args);
 	}
 
 }
